@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - November 22, 2026
+# 🌅 My Daily Briefing - November 23, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Scoop: The Pentagon's case for Canada to "get serious" on defense](https://www.axios.com/2026/11/22/pentagon-canada-defense-restrictions-fact-sheet)
-The Pentagon accused Canada of failing to become a "credible partner" due to its faltering military readiness and low defense spending, according to a sharply worded fact sheet issued by the Pentagon to justify new restrictions on America's...
+### [Mississippi's election fights didn't end with Scott Colom's historic Senate win](https://www.axios.com/2026/11/23/scott-colom-mississippi-election-voting-rights-fallout)
+Mississippi is facing two fights over its election rules after Democrat Scott Colom's historic Senate victory: one over voters marked inactive and another over deadlines for receiving mail-in ballots.Why it matters: The disputes could affec...
 
-### [Behind the Curtain — AI 2027: The reckoning](https://www.axios.com/2026/11/22/behind-the-curtain-ai-2027-the-reckoning)
-We've talked to more than 50 leaders in government, AI, business and cyber — from let-'er-rip AI accelerationists to shut-'er-down critics — and they were unanimous on one chilling assessment:Cyberattacks on business and critical infrastruc...
+### ["Troubling and problematic": Gov. Moore rips Trump's Nvidia actions on "The Axios Show"](https://www.axios.com/2026/11/23/axios-show-moore-trump-nvidia)
+Maryland Gov. Wes Moore criticized President Trump's involvement in Nvidia's decision to reinstate CEO Jensen Huang, calling it "troubling and problematic" in an interview for "The Axios Show."Why it matters: Moore, chair of the National Go...
 
-### [Trump says he'd work with Dems to cap credit card interest, fees](https://www.axios.com/2026/11/21/trump-credit-cards-rates-warren)
-President Trump said Saturday he'd gladly work with Democrats to cap interest and fees on credit cards, arguing that card companies simply make too much money now. Why it matters: Though some argue capping rates would save consumers billion...
+### [Jensen Huang's return to Nvidia sparks bipartisan backlash on Capitol Hill](https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction)
+Nvidia's decision to reinstate Jensen Huang as CEO is drawing criticism and scrutiny — including about national security risks — from members of Congress in both parties.Why it matters: President Trump's push to reinstate Huang creates a he...
 
 
 ## The Points Guy (Latest Offers)
-### [Deal alert: Points and miles travel deals for November 2026](https://thepointsguy.com/deals/points-and-miles-travel-deals/)
-Save, maximize and earn points and miles on various travel purchases this November
+### [Are Capital One’s Travel Tuesday deals worth booking?](https://thepointsguy.com/deals/capital-one-travel-tuesday/)
+Capital One’s Travel Tuesday deals include a free fourth night, 30% off select hotels and Hertz savings. See who qualifies and which offers are worth it.
 
 
 ## 🎭 Top Chicago Happenings
+### [15+ restaurants for an unforgettable New Year’s Eve 2027 dinner in Chicago](https://www.choosechicago.com/blog/dining/new-years-eve-dinner-in-chicago/)
+Featured Chicago community event.
+
+### [15+ holiday pop-up bars and experiences in Chicago](https://www.choosechicago.com/blog/nightlife/chicago-christmas-pop-up-bars/)
+Featured Chicago community event.
+
 ### [Shop Chicago’s gift-filled holiday markets](https://www.choosechicago.com/blog/special-events/shop-chicagos-gift-filled-holiday-markets/)
-Featured Chicago community event.
-
-### [Things to do in Chicago this weekend](https://www.choosechicago.com/blog/special-events/things-to-do-in-chicago-this-weekend/)
-Featured Chicago community event.
-
-### [Indoor things to do in Chicago this winter](https://www.choosechicago.com/blog/tours-attractions/indoor-things-to-do-chicago-winter/)
 Featured Chicago community event.
