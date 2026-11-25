@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - November 24, 2026
+# 🌅 My Daily Briefing - November 25, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,19 +10,19 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Trump talks turkey, and his ballroom, at pardoning event](https://www.axios.com/2026/11/24/trump-turkey-pardon-ballroom)
-President Trump honored a time-worn Washington tradition Tuesday: pardoning poultry — after using the pulpit to praise his White House ballroom and deliver a rally-reminiscent speech.The big picture: Freedom and Feathers, this year's honore...
+### [Macy's Thanksgiving parade postponed for the first time in the event's history](https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather)
+The Macy's Thanksgiving Day Parade has been postponed for the first time in the event's history, the retailer confirmed Wednesday. Why it matters: Macy's was expected to celebrate its 100th Thanksgiving Day Parade with a record 100 inflatab...
 
-### [Criminal charge against incoming House Democrat dropped](https://www.axios.com/2026/11/24/lakesha-womack-charge-dropped-rental-car-nc)
-Prosecutors in Mecklenburg County, N.C., announced Tuesday they are dropping a criminal charge against Rep.-elect LaKesha Womack (D-N.C.) related to an un-returned rental car in 2019.Why it matters: The charge had been a bothersome footnote...
+### ["The flashing red lights couldn't be brighter": Democrats demand new restrictions on AI](https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios)
+Prominent Democrats are calling for new restrictions on AI development following Axios reporting that employees at OpenAI and Anthropic increasingly fear their most powerful models cannot be safely released.Why it matters: The political deb...
 
-### [Oil's downward trend is pushing gasoline lower](https://www.axios.com/2026/11/24/crude-oil-gasoline-prices-down)
-Data: Financial Modeling Prep; Chart: Ben Geman/AxiosBrent crude is trading below $90 per barrel to start the week and briefly dipped to its lowest level since late August.Why it matters: Recent declines should help gasoline prices keep fal...
+### [Anthropic CEO pushes back on Axios reporting on AI and free will](https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios)
+Anthropic CEO Dario Amodei on Wednesday rejected the notion that humans should surrender free will to AI, pushing back on Axios' reporting about a growing ideological divide among top AI executives.Why it matters: This is Amodei's most sign...
 
 
 ## The Points Guy (Latest Offers)
-### [Best price all year: Save 30% with Thrifty Traveler's Black Friday sale](https://thepointsguy.com/deals/thrifty-travelers-black-sale/)
-Get 30% off Thrifty Traveler Premium for a limited time with TPG's exclusive promo code. Score cheap flights, award deals and hotel savings starting at $90.99.
+### [All the best Black Friday flight deals](https://thepointsguy.com/deals/save-airfare-black-friday-deals/)
+Act fast to save hundreds on airfare with these Black Friday, Cyber Monday and Travel Tuesday flight deals for 2026.
 
 
 ## 🎭 Top Chicago Happenings
