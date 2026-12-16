@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 15, 2026
+# 🌅 My Daily Briefing - December 16, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,19 +10,19 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee](https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house)
-House Democrats are circulating a draft letter urging Minority Leader Hakeem Jeffries (D-N.Y.) to support the joint House-Senate select committee on AI that Sen. Elissa Slotkin (D-Mich.) is proposing, Axios has learned.Why it matters: Slotk...
+### ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries)
+Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI:Who gets to write the rules for a technology that could pose an existential threat to humanity?Why it matters: Nearly every...
 
-### [Judge tosses charges against James Comey](https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge)
-A federal judge tossed the government's charges against former FBI director James Comey Monday, ruling prosecutors waited too long to bring charges over an alleged 2016 leak of classified information.Why it matters: The Justice Department h...
+### [Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock](https://www.axios.com/local/washington-dc/2026/12/16/trump-lincoln-memorial-promenade-democrats-ncpc)
+President Trump's allies on the National Capital Planning Commission are moving to exempt his Lincoln Promenade project from approval requirements, Axios has learned, after meeting in a closed-door session on Tuesday.Why it matters: The mov...
 
-### [AI anxiety defines 2026's words of the year](https://www.axios.com/2026/12/14/ai-human-words-of-the-year)
-A common theme links Merriam-Webster's, Cambridge Dictionary's and Oxford University Press' 2026 words of the year: anxiety over artificial intelligence's meteoric rise.Why it matters: Artificial intelligence is reshaping human creativity, ...
+### [House GOP revolt tanks bid to advance defense policy bill](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt)
+Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year.Why it matters: Congress has passed the National Defense A...
 
 
 ## The Points Guy (Latest Offers)
-### [Deal alert: Points and miles travel deals for December 2026](https://thepointsguy.com/deals/points-and-miles-travel-deals/)
-Save, maximize and earn points and miles on various travel purchases this December
+### [Deal alert: Fly lie-flat to Europe for just 45,000 miles](https://thepointsguy.com/deals/europe-business-class-45000-miles-flying-blue/)
+Fly Air France or KLM business class to Europe from 45,000 Flying Blue miles one-way, plus taxes and fees.
 
 
 ## 🎭 Top Chicago Happenings
