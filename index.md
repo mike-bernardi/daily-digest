@@ -10,14 +10,14 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### ["Gazillion dollar question": Inside Dems' messy fight over who will write the rules on AI](https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries)
-Democrats are engulfed in a power struggle over what one lawmaker described as "the gazillion dollar question" on AI:Who gets to write the rules for a technology that could pose an existential threat to humanity?Why it matters: Nearly every...
+### [What's pricier — and cheaper — on America's Christmas table](https://www.axios.com/2026/12/16/christmas-2026-food-prices-dinner-expensive)
+Americans could spend more on Christmas dinner this year — though how much depends on what's on the menu. Why it matters: Grocery prices are rising at their fastest annual pace in more than three years, but not all holiday staples are contr...
 
-### [Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock](https://www.axios.com/local/washington-dc/2026/12/16/trump-lincoln-memorial-promenade-democrats-ncpc)
-President Trump's allies on the National Capital Planning Commission are moving to exempt his Lincoln Promenade project from approval requirements, Axios has learned, after meeting in a closed-door session on Tuesday.Why it matters: The mov...
+### [House Ethics recommends censuring pardoned Democrat Henry Cuellar](https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon)
+The House Ethics Committee found "substantial reason to believe" that Rep. Henry Cuellar (D-Texas) violated House rules by accepting more than $600,000 in gifts from foreign entities in the form of payments to his wife.Why it matters: Cuell...
 
-### [House GOP revolt tanks bid to advance defense policy bill](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt)
-Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks, imperiling its passage before the end of the year.Why it matters: Congress has passed the National Defense A...
+### [States sue OpenAI, Anthropic, other labs to halt frontier AI development](https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai)
+Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models.Why it matters: The suit amounts to o...
 
 
 ## The Points Guy (Latest Offers)
