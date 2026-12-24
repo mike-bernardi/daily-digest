@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 23, 2026
+# 🌅 My Daily Briefing - December 24, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Trump warns China chip curbs could force trade war, hinting at veto](https://www.axios.com/2026/12/23/trump-china-chips-veto)
-President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Exp...
+### [The Senate's new Instagram celebrities](https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok)
+Two of Chuck Schumer's newest senators will bring a power base of their own to Washington next year, with millions of social media followers hanging on their every word.Why it matters: Sens.-elect James Talarico and Abdul El-Sayed will be e...
 
-### [Scoop: New AI breakthroughs cut encryption's survival clock](https://www.axios.com/2026/12/23/ai-encryption-survival-clock)
-Major security leaders are quietly preparing for the possibility that they have less than six months to move away from modern encryption, drastically shortening the runway many presumed they would have, sources tell Axios.Why it matters: A ...
+### [Superintelligence is here, and we're not ready](https://www.axios.com/2026/12/24/superintelligence-were-not-ready)
+We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI, navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come w...
 
-### [Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord](https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate)
-Energy was at the center of some of the biggest surprises of 2026.The big picture: War upended global oil markets, the AI boom faced mounting scrutiny and climate diplomacy crumbled.Catch up quick: Here are the year's biggest surprises, alo...
+### [Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)
+Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch.Why it matters: Peak season is the biggest stress test yet for the automation transforming global shipping.The big...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
-The American Express Platinum offers numerous statement credits, premium lounge access, elite hotel status and more. Here's the current offer.
+### [Worth the wait: A review of the stylish new Thompson Rome](https://thepointsguy.com/hotel/reviews/thompson-rome/)
+Hyatt's long-awaited Thompson Rome delivers stylish rooms, excellent Italian dining and panoramic rooftop views in the heart of the Eternal City.
 
-### [Japan's cherry blossom season starts early this year: See the full 2027 forecast](https://thepointsguy.com/travel/japan-cherry-blossom-forecast-2027/)
-Japan's legendary cherry blossoms are projected to open early in 2027--learn where and when to see them.
+### [Do hotel stays on Dec. 31 count toward earning status for this year or next?](https://thepointsguy.com/news/hotel-credit-new-year/)
+Booking a hotel night over New Year's Eve as a last push for elite status qualification can be risky. Will your stay count toward status this year or next?
 
-### [Brian Kelly's wallet: How I turn food purchases into first-class flights with the Amex Gold](https://thepointsguy.com/credit-cards/brian-kelly-wallet-amex-gold-worth-it/)
-Find out why Brian Kelly keeps the Amex Gold in his wallet, from earning bonus points on dining and groceries to redeeming rewards for luxury travel.
+### [Ending soon: Get more than $4,000 in value with the bonus on the Chase Sapphire Reserve for Business](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-business-current-offer/)
+The Chase Sapphire Reserve for Business offers a substantial welcome bonus, plus valuable business-related benefits and statement credits.
 
 
 ## 🎭 Top Chicago Happenings
