@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 24, 2026
+# 🌅 My Daily Briefing - December 25, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [The Senate's new Instagram celebrities](https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok)
-Two of Chuck Schumer's newest senators will bring a power base of their own to Washington next year, with millions of social media followers hanging on their every word.Why it matters: Sens.-elect James Talarico and Abdul El-Sayed will be e...
+### [How America's shrinking child population is reshaping Christmas traditions](https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking)
+From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home.Why it matters: Nine in 10 U.S. adult...
 
-### [Superintelligence is here, and we're not ready](https://www.axios.com/2026/12/24/superintelligence-were-not-ready)
-We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI, navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come w...
+### [Why sad Christmas songs make us feel good](https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like)
+Christmastime is known for being merry and bright, but the music can pack a surprisingly sad punch.  Think about "Blue Christmas," "Hard Candy Christmas" and "Last Christmas." Even "I'll Be Home for Christmas" and "Have Yourself a Merry Lit...
 
-### [Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)
-Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch.Why it matters: Peak season is the biggest stress test yet for the automation transforming global shipping.The big...
+### [Witkoff's secret Taliban talks uncovered missing American's fate](https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi)
+White House envoy Steve Witkoff conducted backchannel negotiations with the Taliban through a Pakistani mediator that led to the breakthrough this week in the case of missing Afghan-American citizen Mahmood Shah Habibi, according to two sou...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [Worth the wait: A review of the stylish new Thompson Rome](https://thepointsguy.com/hotel/reviews/thompson-rome/)
-Hyatt's long-awaited Thompson Rome delivers stylish rooms, excellent Italian dining and panoramic rooftop views in the heart of the Eternal City.
+### [Getting started with points, miles and credit cards to travel](https://thepointsguy.com/credit-cards/getting-started-points-miles/)
+Getting into points and miles can be daunting. In this guide, I'll walk you through everything you need to know to get started.
 
-### [Do hotel stays on Dec. 31 count toward earning status for this year or next?](https://thepointsguy.com/news/hotel-credit-new-year/)
-Booking a hotel night over New Year's Eve as a last push for elite status qualification can be risky. Will your stay count toward status this year or next?
+### [A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
+Hilton Honors has expanded its all-inclusive offerings in Cancun with this relaxed yet elevated adults-only retreat.
 
-### [Ending soon: Get more than $4,000 in value with the bonus on the Chase Sapphire Reserve for Business](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-business-current-offer/)
-The Chase Sapphire Reserve for Business offers a substantial welcome bonus, plus valuable business-related benefits and statement credits.
+### [I stopped maximizing hotel free nights and found more value](https://thepointsguy.com/credit-cards/i-stopped-maximizing-hotel-free-nights-and-found-more-value/)
+Hotel free night certificates don't need to become an optimization project. Here's how I use mine for an easy annual getaway that I actually enjoy.
 
 
 ## 🎭 Top Chicago Happenings
