@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 25, 2026
+# 🌅 My Daily Briefing - December 26, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [How America's shrinking child population is reshaping Christmas traditions](https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking)
-From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home.Why it matters: Nine in 10 U.S. adult...
+### [Congress "literally can't keep up" with all the AI bills](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)
+AI has generated such an "explosion" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned.Why it matters: Widespread AI use is forcing congressional administrators to rethin...
 
-### [Why sad Christmas songs make us feel good](https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like)
-Christmastime is known for being merry and bright, but the music can pack a surprisingly sad punch.  Think about "Blue Christmas," "Hard Candy Christmas" and "Last Christmas." Even "I'll Be Home for Christmas" and "Have Yourself a Merry Lit...
+### [Americans are arming up for an uncertain 2027](https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027)
+Data: National Shooting Sports Foundation; Chart: Herb Scribner and Erin Davis/AxiosAmericans are stocking up on firearms and weaponry in the wake of the 2026 midterm elections amid political and technology anxiety.The big picture: The surg...
 
-### [Witkoff's secret Taliban talks uncovered missing American's fate](https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi)
-White House envoy Steve Witkoff conducted backchannel negotiations with the Taliban through a Pakistani mediator that led to the breakthrough this week in the case of missing Afghan-American citizen Mahmood Shah Habibi, according to two sou...
+### [Kwanzaa turns 60 amid renewed battles over Black history and identity](https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history)
+Kwanzaa turns 60 this month with no clear sense of who will keep its candles burning.Why it matters: As Americans fight over who gets to teach Black history, a holiday that gives Black families a way to pass down their history at home faces...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [Getting started with points, miles and credit cards to travel](https://thepointsguy.com/credit-cards/getting-started-points-miles/)
-Getting into points and miles can be daunting. In this guide, I'll walk you through everything you need to know to get started.
+### [The 5 best airline credit cards with annual fees of $150 or less](https://thepointsguy.com/credit-cards/best-airline-credit-cards-with-annual-fees-150-or-less/)
+Semi-frequent travelers or those looking to make the most of their trips with their preferred airline should consider a card with $150 or less in annual fees.
 
-### [A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
-Hilton Honors has expanded its all-inclusive offerings in Cancun with this relaxed yet elevated adults-only retreat.
+### [Guide to Fetch: How this program earns me even more points on my grocery trips](https://thepointsguy.com/loyalty-programs/fetch-app-turn-receipts-into-rewards/)
+Down the Fetch app to turn your receipts into rewards.
 
-### [I stopped maximizing hotel free nights and found more value](https://thepointsguy.com/credit-cards/i-stopped-maximizing-hotel-free-nights-and-found-more-value/)
-Hotel free night certificates don't need to become an optimization project. Here's how I use mine for an easy annual getaway that I actually enjoy.
+### [Home sweet home in Rome: A review of Hotel Urbana, a Tribute Portfolio Hotel](https://thepointsguy.com/hotel/reviews/hotel-urbana-tribute-portfolio/)
+Located in the historic Monti neighborhood, Hotel Urbana, a Tribute Portfolio Hotel opened in 2026 and offers a blend of history and modern elegance in the Eternal City.
 
 
 ## 🎭 Top Chicago Happenings
