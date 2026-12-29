@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 28, 2026
+# 🌅 My Daily Briefing - December 29, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Why Cuban Americans are celebrating Trump's Cuba strike](https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba)
-Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana, even as experts push back o...
+### [U.S. allies and foes unite at UN against Trump's Cuba strikes](https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz)
+The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba.Why it matters:  Trump is threatening a wider war in America's b...
 
-### [Trump's Cuba strikes draw Republican cheers and rebukes](https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions)
-Several Cuban American politicians celebrated the Trump administration's strikes on Havana early Monday morning, with some hailing the operation as a national security success story.But some Republicans immediately criticized the attack as ...
+### [Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran](https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel)
+Vice President Vance is expected to meet with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues, according to two U.S. sources with direct knowledge of the matter. ...
 
-### [Trump is talking about Cuba like he talked about Iran](https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric)
-President Trump called for the liberation of the Cuban people following Monday morning's airstrikes on Havana, echoing language he used at the outset of the Iran war earlier this year.Why it matters: The prospect of another expanding U.S. m...
+### [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing)
+Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced.Why it matters: It is sure to be ...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [How many credit cards should you have?](https://thepointsguy.com/credit-cards/how-many-credit-cards-should-you-have/)
-Wondering how many credit cards you should have? Learn the right number for beginners, rewards enthusiasts and those who prefer simplicity.
+### [TSA expands Touchless ID to most major airlines, eases 2 major TSA PreCheck hurdles](https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes/)
+The TSA is bringing TSA PreCheck Touchless ID to more airlines, while easing two of the biggest headaches faced by PreCheck members.
 
-### [Nor'easter snarls holiday air travel, disrupts more than 6,600 flights](https://thepointsguy.com/news/airline-cancelations-delays-winter-week-flights/)
-The flight disruptions came as a strong “nor’easter” coastal storm brought heavy rain and strong winds to the busy airports serving New York and Boston.
+### [The ultimate guide to credit card application restrictions](https://thepointsguy.com/credit-cards/credit-card-application-restrictions/)
+Here's a look at application rules and guidelines for American Express, Bank of America, Barclays, Capital One, Chase, Citi and Wells Fargo.
 
-### [13 great European destinations to visit in winter](https://thepointsguy.com/travel/great-european-winter-destinations/)
-Visit these places in Europe during winter and experience the continent's cultural riches and regional cuisine minus the crowds and high prices of peak season.
+### [6 things to do to improve your credit score in 2027](https://thepointsguy.com/credit-cards/new-years-resolution-improve-credit/)
+If you want to improve your credit score in 2027, we have you covered. Here are six things you can do to meet your credit score resolutions.
 
 
 ## 🎭 Top Chicago Happenings
