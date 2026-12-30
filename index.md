@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 29, 2026
+# 🌅 My Daily Briefing - December 30, 2026
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [U.S. allies and foes unite at UN against Trump's Cuba strikes](https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz)
-The U.S. stood alone among the UN Security Council's five permanent members Tuesday as a defiant American ambassador lashed out at critics of President Trump's strikes on Cuba.Why it matters:  Trump is threatening a wider war in America's b...
+### [Trump convenes Iran meeting as he considers fresh strikes](https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team)
+President Trump is expected to hold a meeting on Wednesday evening with his national security team about Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, ...
 
-### [Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran](https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel)
-Vice President Vance is expected to meet with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues, according to two U.S. sources with direct knowledge of the matter. ...
+### [Trump signs ban on war and death bets on prediction markets](https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban)
+President Trump signed a bill into law Monday banning bets on war, death or terrorism on federally regulated prediction markets, the White House announced Tuesday evening. Why it matters: The law seeks to stop Americans from gamifying trage...
 
-### [Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing)
-Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced.Why it matters: It is sure to be ...
+### [Trump and Putin discuss final steps of fragile holiday truce](https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire)
+President Trump spoke with Russian President Vladimir Putin on Wednesday to discuss the final phase of the Russia-Ukraine prisoner exchange and the New Year's ceasefire. Why it matters: Trump wanted to make sure the last phase of the prison...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [TSA expands Touchless ID to most major airlines, eases 2 major TSA PreCheck hurdles](https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes/)
-The TSA is bringing TSA PreCheck Touchless ID to more airlines, while easing two of the biggest headaches faced by PreCheck members.
+### [How credit cards can help you kick off your New Year’s resolutions](https://thepointsguy.com/credit-cards/best-card-pair-with-new-years-resolution/)
+Whatever your resolutions for 2027 are, your credit cards can help. Here's how you can use them to earn bonus rewards as you strive to reach your 2027 goals.
 
-### [The ultimate guide to credit card application restrictions](https://thepointsguy.com/credit-cards/credit-card-application-restrictions/)
-Here's a look at application rules and guidelines for American Express, Bank of America, Barclays, Capital One, Chase, Citi and Wells Fargo.
+### [Lufthansa Miles & More: How to earn and redeem rewards, elite status and more](https://thepointsguy.com/loyalty-programs/lufthansa-miles-and-more/)
+Miles & More is the loyalty program used by Lufthansa, Swiss and other European airlines. Here's how to use it to earn and redeem points and miles.
 
-### [6 things to do to improve your credit score in 2027](https://thepointsguy.com/credit-cards/new-years-resolution-improve-credit/)
-If you want to improve your credit score in 2027, we have you covered. Here are six things you can do to meet your credit score resolutions.
+### [How to use Google Flights to find cheap flights: A complete guide](https://thepointsguy.com/airline/google-flights-guide/)
+Here's everything you need to know about how to search for discounts, deals and fare sales like a pro on Google Flights.
 
 
 ## 🎭 Top Chicago Happenings
