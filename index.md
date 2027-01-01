@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - December 31, 2026
+# 🌅 My Daily Briefing - January 01, 2027
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Trump signs law extending search for answers in hundreds of civil rights cold cases](https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump)
-President Trump signed a bipartisan bill Wednesday giving a federal board until 2030 to pry loose government records on lynchings, racist killings and other civil rights cases that have gone unsolved for decades.Why it matters: The law aver...
+### [Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida](https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe)
+The Trump administration is opening a large South Florida-based criminal investigation into suspected leakers and pro-Cuba communist activists, senior administration officials tell Axios.Why it matters: The investigation intensifies Preside...
 
-### [Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea](https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order)
-President Trump signed an executive order Wednesday that would block Americans from sending money to Somalia, following through on a threat he made earlier this week.The big picture: The sweeping ban marks a sharp escalation in the administ...
+### [Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran](https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes)
+President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions be...
 
-### [Trump to Axios: "We haven't made a decision" on new Iran strikes](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)
-President Trump told Axios in a brief phone call Thursday that he hasn't decided yet whether to relaunch major strikes against Iran. Why it matters: Trump is considering a new military campaign against Iran in the coming days, U.S. official...
+### [U.S. intelligence chiefs warn of Cuba's growing drone capabilities](https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities)
+Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action, according to newly declassified intelligence outlined in a Dec. 31 letter ...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [The best ski resorts in the US for your next trip to the slopes](https://thepointsguy.com/hotel/best-ski-resorts-in-the-us/)
-From Colorado and Wyoming to Vermont and California, here are the best ski resorts in the U.S., including where to stay, what to do and where to eat.
+### [Discover's Q1 2027 cash-back categories are now live: Earn 5% back at grocery stores, home improvement stores and department stores.](https://thepointsguy.com/credit-cards/activate-discover-cash-back-quarterly-categories/)
+Discover's first-quarter 2027 bonus categories are now live. Here's how to earn 5% cash back at grocery, home improvement and department stores.
 
-### [This app pays you to walk. Here's how it works](https://thepointsguy.com/loyalty-programs/weward-how-to-get-paid-to-walk/)
-You can turn your step count into cash and gift cards with the WeWard walking rewards app. Here's how it works.
+### [Chase Freedom Q1 categories now live: Earn 5% cash back on groceries and streaming](https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/)
+You won't want to miss out on a single point — or cent of cash back — on your spending. Here's how to activate your Chase Freedom and Freedom Flex 5% earnings.
 
-### [The best airport amenities of 2026](https://thepointsguy.com/guide/2026-best-airport-amenities/)
-Here’s a month-by-month roundup of the 2026 amenities and offerings that caught our eye at airports across the country.
+### [The best credit card welcome bonuses of January 2027](https://thepointsguy.com/credit-cards/limited-time-card-offers/)
+Make sure these elevated and limited-time credit card offers are on your radar this month, or you could end up missing out.
 
 
 ## 🎭 Top Chicago Happenings
