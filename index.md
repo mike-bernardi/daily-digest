@@ -1,6 +1,6 @@
 <style>body{background-color:#0d1117!important;color:#c9d1d9!important;padding:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}a{color:#58a6ff!important;text-decoration:none;}a:hover{text-decoration:underline;}h1,h2,h3{color:#f0f6fc!important;}h1{border-bottom:1px solid #21262d!important;padding-bottom:10px;}h2{margin-top:30px;border-bottom:1px solid #21262d!important;padding-bottom:5px;}h3{margin-top:20px;font-size:1.15em;}</style>
 
-# 🌅 My Daily Briefing - January 01, 2027
+# 🌅 My Daily Briefing - January 02, 2027
 
 Your private, automated dashboard sorted dynamically by traffic and popular interaction.
 
@@ -10,27 +10,27 @@ Your private, automated dashboard sorted dynamically by traffic and popular inte
 ## Axios (Trending News)
 *(Most Popular module unavailable — showing latest stories instead)*
 
-### [Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida](https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe)
-The Trump administration is opening a large South Florida-based criminal investigation into suspected leakers and pro-Cuba communist activists, senior administration officials tell Axios.Why it matters: The investigation intensifies Preside...
+### [Trump rewrites the terms of victory in Iran](https://www.axios.com/2027/01/02/trump-iran-war-objectives-victory)
+The Trump administration on Saturday backed away from some of its maximalist military objectives in Iran, giving President Trump more latitude to declare victory in a war he already declared won.Why it matters: Ten months into a war Trump p...
 
-### [Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran](https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes)
-President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions be...
+### [Israeli officials announce Iran's supreme leader killed in strike](https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel)
+Israel believes Iranian Supreme Leader Mojtaba Khamenei was killed in a strike on the compound where he was secretly residing in the northeastern city of Mashhad, according to multiple Israeli and U.S. officials. A senior Israeli official s...
 
-### [U.S. intelligence chiefs warn of Cuba's growing drone capabilities](https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities)
-Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action, according to newly declassified intelligence outlined in a Dec. 31 letter ...
+### [Iran's supreme leader Mojtaba Khamenei is dead, Trump says](https://www.axios.com/2027/01/02/iran-khamenei-dead-trump)
+Iran's supreme leader Mojtaba Khamenei is dead, President Trump said Saturday.The big picture: Khamenei's death triggers another scramble for Iran's leadership, which was thrown into turmoil following the death of his predecessor and father...
 
 
 ## The Points Guy (Latest Offers)
 *(No dedicated deals posts in the current feed — showing latest TPG stories)*
 
-### [Discover's Q1 2027 cash-back categories are now live: Earn 5% back at grocery stores, home improvement stores and department stores.](https://thepointsguy.com/credit-cards/activate-discover-cash-back-quarterly-categories/)
-Discover's first-quarter 2027 bonus categories are now live. Here's how to earn 5% cash back at grocery, home improvement and department stores.
+### [Reader mistake story: I transferred 100,000 points for an award I couldn’t book](https://thepointsguy.com/news/aeroplan-phantom-award-transfer-mistake/)
+A TPG reader moved 100,000 Chase points to Air Canada Aeroplan after finding Copa Airlines awards that appeared bookable. Here’s how to reduce your risk of phantom award space.
 
-### [Chase Freedom Q1 categories now live: Earn 5% cash back on groceries and streaming](https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/)
-You won't want to miss out on a single point — or cent of cash back — on your spending. Here's how to activate your Chase Freedom and Freedom Flex 5% earnings.
+### [Time to make your pick: Alaska and Hawaiian's Atmos Rewards 'choice accrual' is now live](https://thepointsguy.com/news/alaska-airlines-hawaiian-airlines-atmos-rewards-choice-accrual/)
+It’s time for loyalists of Alaska Airlines and Hawaiian Airlines to decide how if want to earn points and status via flights, miles or dollars.
 
-### [The best credit card welcome bonuses of January 2027](https://thepointsguy.com/credit-cards/limited-time-card-offers/)
-Make sure these elevated and limited-time credit card offers are on your radar this month, or you could end up missing out.
+### [The 7 best credit cards to maximize fitness spending](https://thepointsguy.com/credit-cards/best-cards-exercise-fanatics/)
+Some credit cards will reward you for spending related to gym, fitness classes and workout equipment. Here's what you need to know to maximize your earnings.
 
 
 ## 🎭 Top Chicago Happenings
